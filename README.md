@@ -1,2 +1,3 @@
-# Multi-Attention-coding
-Notebook exploring causal&amp;Multi attention mechanisms and their applications in machine learning models.
+# Credit-Card-Project
+Machine Learning project analyzing Atliquo’s credit card data to predict customers’ behavior.
+
